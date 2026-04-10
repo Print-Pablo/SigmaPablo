@@ -1,6 +1,11 @@
 document.addEventListener("DOMContentLoaded", () => {
 
-  // ===== HAMBURGUESA =====
+  AOS.init({
+    duration: 700,
+    once: true,
+    offset: 80
+  });
+
   const btn = document.getElementById("hamburguesa");
   const nav = document.getElementById("nav");
 
@@ -16,46 +21,11 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // ===== LIGHTBOX =====
-  const lightbox = document.getElementById("lightbox");
-  const lightboxImg = document.getElementById("lightbox-img");
-  const lightboxCerrar = document.getElementById("lightbox-cerrar");
-
-  // Aplica lightbox a TODAS las imagenes con clase img-preview y galeria-img
-  document.querySelectorAll(".img-preview, .galeria-img").forEach(img => {
-    img.addEventListener("click", () => {
-      lightboxImg.src = img.src;
-      lightbox.classList.add("activo");
-    });
-  });
-
-  lightboxCerrar.addEventListener("click", () => {
-    lightbox.classList.remove("activo");
-    lightboxImg.src = "";
-  });
-
-  lightbox.addEventListener("click", (e) => {
-    if (e.target === lightbox) {
-      lightbox.classList.remove("activo");
-      lightboxImg.src = "";
-    }
-  });
-
-  // Cerrar con tecla Escape
-  document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") {
-      lightbox.classList.remove("activo");
-      lightboxImg.src = "";
-    }
-  });
-
-  // ===== FORMULARIO =====
   const form = document.getElementById("form");
   const respuesta = document.getElementById("respuesta");
 
   form.addEventListener("submit", e => {
     e.preventDefault();
-
     const nombre = document.getElementById("nombre").value.trim();
     const correo = document.getElementById("correo").value.trim();
     const mensaje = document.getElementById("mensaje").value.trim();

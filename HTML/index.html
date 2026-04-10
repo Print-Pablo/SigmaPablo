@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Semillero SIGMA</title>
 <link rel="stylesheet" href="/CSS/styles.css">
- <link rel="stylesheet" href="../node_modules/lightbox2/dist/css/lightbox.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css">
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
 <link rel="icon" href="/img/LogoSigma.png">
 </head>
 <body>
@@ -29,10 +30,9 @@
   </nav>
 </header>
 
-<!-- INICIO -->
 <section id="inicio" class="seccion">
   <div class="inicio-contenido">
-    <div class="inicio-texto">
+    <div class="inicio-texto" data-aos="fade-right">
       <h2>Bienvenido a SIGMA</h2>
       <p>Somos un semillero de investigación universitario enfocado en el desarrollo de software,
         inteligencia artificial y soluciones tecnológicas innovadoras. Nuestro equipo está conformado
@@ -45,58 +45,55 @@
         desarrollado <strong>8 proyectos de investigación</strong> y formado a más de
         <strong>60 estudiantes</strong> en habilidades tecnológicas avanzadas.</p>
     </div>
-
-    
-     <div class="ImagenLight">
-          <a href="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600" data-lightbox="image-3" data-title="EduTech">
-            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600" class="ImagenBox" alt="Imagen 1" width="200">
-          </a>
+    <div class="ImagenLight" data-aos="fade-left">
+      <a href="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1200" data-lightbox="inicio" data-title="Equipo SIGMA">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600" class="ImagenBox" alt="Equipo SIGMA">
+      </a>
+    </div>
   </div>
 </section>
 
-<!-- SOBRE -->
 <section id="sobre" class="seccion">
-  <h2>Sobre el Semillero</h2>
+  <h2 data-aos="fade-up">Sobre el Semillero</h2>
   <div class="grid">
-    <div class="card">
+    <div class="card" data-aos="fade-up" data-aos-delay="0">
       <h3>Mision</h3>
       <p>Formar estudiantes con habilidades en investigación y desarrollo tecnológico.</p>
     </div>
-    <div class="card">
+    <div class="card" data-aos="fade-up" data-aos-delay="100">
       <h3>Vision</h3>
       <p>Ser un referente en innovación y desarrollo de software a nivel nacional.</p>
     </div>
-    <div class="card">
+    <div class="card" data-aos="fade-up" data-aos-delay="200">
       <h3>Objetivos</h3>
       <p>Crear proyectos tecnológicos, participar en eventos y fomentar el aprendizaje.</p>
     </div>
   </div>
 </section>
 
-<!-- EQUIPOS -->
 <section id="equipos" class="seccion">
-  <h2>Equipos de Trabajo</h2>
-  <p class="seccion-subtitulo">Conoce a las personas que hacen posible SIGMA</p>
+  <h2 data-aos="fade-up">Equipos de Trabajo</h2>
+  <p class="seccion-subtitulo" data-aos="fade-up">Conoce a las personas que hacen posible SIGMA</p>
 
   <div class="equipo-bloque">
-    <div class="equipo-header">
+    <div class="equipo-header" data-aos="fade-up">
       <h3>Desarrollo Web</h3>
       <p>Equipo encargado de diseñar y construir aplicaciones web modernas, desde interfaces de usuario hasta arquitecturas backend robustas. Trabajamos con tecnologías como HTML, CSS, JavaScript, React y Node.js.</p>
     </div>
     <div class="grid integrantes">
-      <div class="card integrante">
+      <div class="card integrante" data-aos="zoom-in" data-aos-delay="0">
         <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDu3N-_GFX8BL1j_DCVxwluJw0-6VE92uFtg&s" alt="Carlos López">
         <h4>Carlos Diddy</h4>
         <span class="rol">Lider de equipo</span>
         <p>Especialista en React y arquitectura frontend.</p>
       </div>
-      <div class="card integrante">
+      <div class="card integrante" data-aos="zoom-in" data-aos-delay="100">
         <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVYjTH6SPWsmlsch-1-s0dXNWE-CDKZ57ePw&s" alt="Valentina Ríos">
         <h4>Amaranta Hanks</h4>
         <span class="rol">Backend Developer</span>
         <p>Enfocada en APIs REST y bases de datos.</p>
       </div>
-      <div class="card integrante">
+      <div class="card integrante" data-aos="zoom-in" data-aos-delay="200">
         <img src="https://i.pinimg.com/736x/f1/45/13/f145137f744edc5e283cf94dd676ab92.jpg" alt="Andrés Mora">
         <h4>Andrés Mora</h4>
         <span class="rol">UI/UX Designer</span>
@@ -106,24 +103,24 @@
   </div>
 
   <div class="equipo-bloque">
-    <div class="equipo-header">
+    <div class="equipo-header" data-aos="fade-up">
       <h3>Inteligencia Artificial</h3>
       <p>Equipo dedicado a la investigación y aplicación de modelos de machine learning y análisis de datos. Desarrollamos soluciones predictivas y sistemas inteligentes que resuelven problemas del mundo real.</p>
     </div>
     <div class="grid integrantes">
-      <div class="card integrante">
+      <div class="card integrante" data-aos="zoom-in" data-aos-delay="0">
         <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Laura Gómez">
         <h4>Laura Gómez</h4>
         <span class="rol">Lider de equipo</span>
         <p>Investigadora en modelos de deep learning.</p>
       </div>
-      <div class="card integrante">
+      <div class="card integrante" data-aos="zoom-in" data-aos-delay="100">
         <img src="https://prod-img.belfasttelegraph.co.uk/public/incoming/594a8v-jeffrey-epstein-died-by-suicide-in-2019-while-awaiting-trial-on-sex-trafficking-charges/alternates/ONE_ONE_256/Jeffrey%20Epstein%20died%20by%20suicide%20in%202019%20while%20awaiting%20trial%20on%20sex%20trafficking%20charges" alt="Jefrey Torres">
         <h4>Jefrey Torres</h4>
         <span class="rol">Data Scientist</span>
         <p>Análisis de datos y visualización estadística.</p>
       </div>
-      <div class="card integrante">
+      <div class="card integrante" data-aos="zoom-in" data-aos-delay="200">
         <img src="https://randomuser.me/api/portraits/women/21.jpg" alt="Sara Nieto">
         <h4>Sara Nieto</h4>
         <span class="rol">ML Engineer</span>
@@ -133,14 +130,13 @@
   </div>
 </section>
 
-<!-- EVENTOS -->
 <section id="eventos" class="seccion">
-  <h2>Eventos</h2>
-  <p class="seccion-subtitulo">Espacios de aprendizaje, competencia y crecimiento</p>
+  <h2 data-aos="fade-up">Eventos</h2>
+  <p class="seccion-subtitulo" data-aos="fade-up">Espacios de aprendizaje, competencia y crecimiento</p>
 
-  <h3 class="eventos-categoria">Proximos Eventos</h3>
+  <h3 class="eventos-categoria" data-aos="fade-up">Proximos Eventos</h3>
   <div class="grid">
-    <div class="card evento-card proximo">
+    <div class="card evento-card proximo" data-aos="fade-up" data-aos-delay="0">
       <span class="evento-badge">Proximo</span>
       <h4>Hackathon SIGMA 2026</h4>
       <div class="evento-info">
@@ -149,7 +145,7 @@
       </div>
       <p>Competencia de programación de 24 horas donde equipos de hasta 4 personas desarrollan soluciones tecnológicas a problemas reales. Habrá premios para los 3 primeros lugares.</p>
     </div>
-    <div class="card evento-card proximo">
+    <div class="card evento-card proximo" data-aos="fade-up" data-aos-delay="100">
       <span class="evento-badge">Proximo</span>
       <h4>Taller de Machine Learning</h4>
       <div class="evento-info">
@@ -158,7 +154,7 @@
       </div>
       <p>Aprende los fundamentos del machine learning desde cero. Taller práctico con Python y scikit-learn. Cupos limitados a 30 estudiantes. No se requiere experiencia previa.</p>
     </div>
-    <div class="card evento-card proximo">
+    <div class="card evento-card proximo" data-aos="fade-up" data-aos-delay="200">
       <span class="evento-badge">Proximo</span>
       <h4>Conferencia Tech SIGMA</h4>
       <div class="evento-info">
@@ -169,9 +165,9 @@
     </div>
   </div>
 
-  <h3 class="eventos-categoria">Eventos Pasados</h3>
+  <h3 class="eventos-categoria" data-aos="fade-up">Eventos Pasados</h3>
   <div class="grid">
-    <div class="card evento-card pasado">
+    <div class="card evento-card pasado" data-aos="fade-up" data-aos-delay="0">
       <span class="evento-badge pasado-badge">Realizado</span>
       <h4>Bootcamp Web 2025</h4>
       <div class="evento-info">
@@ -180,7 +176,7 @@
       </div>
       <p>Bootcamp intensivo de desarrollo web con más de 40 participantes. Se abordaron temas de HTML, CSS, JavaScript y React durante una semana completa de formación.</p>
     </div>
-    <div class="card evento-card pasado">
+    <div class="card evento-card pasado" data-aos="fade-up" data-aos-delay="100">
       <span class="evento-badge pasado-badge">Realizado</span>
       <h4>Feria de Proyectos SIGMA</h4>
       <div class="evento-info">
@@ -189,7 +185,7 @@
       </div>
       <p>Exposición de los 8 proyectos desarrollados durante el año. Asistieron más de 200 personas entre estudiantes, docentes y empresas interesadas en los proyectos presentados.</p>
     </div>
-    <div class="card evento-card pasado">
+    <div class="card evento-card pasado" data-aos="fade-up" data-aos-delay="200">
       <span class="evento-badge pasado-badge">Realizado</span>
       <h4>Charla: IA y el Futuro</h4>
       <div class="evento-info">
@@ -201,12 +197,11 @@
   </div>
 </section>
 
-<!-- RESULTADOS -->
 <section id="resultados" class="seccion">
-  <h2>Resultados de Investigacion</h2>
-  <p class="seccion-subtitulo">Proyectos desarrollados y logros obtenidos por el semillero</p>
+  <h2 data-aos="fade-up">Resultados de Investigacion</h2>
+  <p class="seccion-subtitulo" data-aos="fade-up">Proyectos desarrollados y logros obtenidos por el semillero</p>
   <div class="grid">
-    <div class="card resultado-card">
+    <div class="card resultado-card" data-aos="fade-up" data-aos-delay="0">
       <div class="resultado-icon">01</div>
       <h4>Sistema de Deteccion de Plagas</h4>
       <span class="resultado-tag">Inteligencia Artificial</span>
@@ -217,7 +212,7 @@
         <li>Publicado en congreso nacional</li>
       </ul>
     </div>
-    <div class="card resultado-card">
+    <div class="card resultado-card" data-aos="fade-up" data-aos-delay="100">
       <div class="resultado-icon">02</div>
       <h4>Plataforma de Gestion Academica</h4>
       <span class="resultado-tag">Desarrollo Web</span>
@@ -228,7 +223,7 @@
         <li>Integración con sistema universitario</li>
       </ul>
     </div>
-    <div class="card resultado-card">
+    <div class="card resultado-card" data-aos="fade-up" data-aos-delay="200">
       <div class="resultado-icon">03</div>
       <h4>App de Salud Mental Estudiantil</h4>
       <span class="resultado-tag">Mobile</span>
@@ -239,7 +234,7 @@
         <li>Premio a mejor app universitaria 2025</li>
       </ul>
     </div>
-    <div class="card resultado-card">
+    <div class="card resultado-card" data-aos="fade-up" data-aos-delay="300">
       <div class="resultado-icon">04</div>
       <h4>Analisis de Desercion Estudiantil</h4>
       <span class="resultado-tag">Data Science</span>
@@ -253,14 +248,13 @@
   </div>
 </section>
 
-<!-- PRODUCTOS ACADEMICOS -->
 <section id="productos" class="seccion">
-  <h2>Productos Academicos</h2>
-  <p class="seccion-subtitulo">Publicaciones, artículos e informes generados por el semillero</p>
+  <h2 data-aos="fade-up">Productos Academicos</h2>
+  <p class="seccion-subtitulo" data-aos="fade-up">Publicaciones, artículos e informes generados por el semillero</p>
 
-  <h3 class="eventos-categoria">Libros y Guias</h3>
+  <h3 class="eventos-categoria" data-aos="fade-up">Libros y Guias</h3>
   <div class="grid">
-    <div class="card producto-card">
+    <div class="card producto-card" data-aos="fade-up" data-aos-delay="0">
       <div class="producto-tipo libro">Libro</div>
       <h4>Introduccion al Machine Learning con Python</h4>
       <p class="producto-autores">Lopez, C. — Gomez, L. — Torres, M.</p>
@@ -268,7 +262,7 @@
       <p>Guía práctica para estudiantes que desean iniciarse en el mundo del aprendizaje automático usando Python, scikit-learn y TensorFlow.</p>
       <a href="#" class="btn-descarga">Descargar PDF</a>
     </div>
-    <div class="card producto-card">
+    <div class="card producto-card" data-aos="fade-up" data-aos-delay="100">
       <div class="producto-tipo libro">Libro</div>
       <h4>Desarrollo Web Moderno: De HTML a React</h4>
       <p class="producto-autores">Rios, V. — Mora, A.</p>
@@ -278,9 +272,9 @@
     </div>
   </div>
 
-  <h3 class="eventos-categoria">Articulos Publicados</h3>
+  <h3 class="eventos-categoria" data-aos="fade-up">Articulos Publicados</h3>
   <div class="grid">
-    <div class="card producto-card">
+    <div class="card producto-card" data-aos="fade-up" data-aos-delay="0">
       <div class="producto-tipo articulo">Articulo</div>
       <h4>Deteccion Temprana de Plagas mediante Redes Neuronales Convolucionales</h4>
       <p class="producto-autores">Gomez, L. — Nieto, S.</p>
@@ -288,7 +282,7 @@
       <p>Articulo de investigación que presenta los resultados del proyecto de detección de plagas con visión por computador.</p>
       <a href="#" class="btn-descarga">Ver Articulo</a>
     </div>
-    <div class="card producto-card">
+    <div class="card producto-card" data-aos="fade-up" data-aos-delay="100">
       <div class="producto-tipo articulo">Articulo</div>
       <h4>Prediccion de Desercion Estudiantil con Modelos de Machine Learning</h4>
       <p class="producto-autores">Torres, M. — Lopez, C.</p>
@@ -296,7 +290,7 @@
       <p>Ponencia presentada en el congreso nacional sobre el uso de modelos predictivos para reducir la deserción universitaria.</p>
       <a href="#" class="btn-descarga">Ver Articulo</a>
     </div>
-    <div class="card producto-card">
+    <div class="card producto-card" data-aos="fade-up" data-aos-delay="200">
       <div class="producto-tipo ponencia">Ponencia</div>
       <h4>Semilleros de Investigacion como Motor de Innovacion Universitaria</h4>
       <p class="producto-autores">Lopez, C. — Gomez, L. — Rios, V.</p>
@@ -307,30 +301,34 @@
   </div>
 </section>
 
-<!-- GALERIA -->
 <section id="galeria" class="seccion">
-  <h2>Galeria</h2>
-  <p class="seccion-subtitulo">Momentos y actividades del semillero</p>
+  <h2 data-aos="fade-up">Galeria</h2>
+  <p class="seccion-subtitulo" data-aos="fade-up">Momentos y actividades del semillero</p>
   <div class="galeria-grid">
-    <img class="galeria-img" src="https://images.unsplash.com/photo-1531482615713-2afd69097998?w=600" alt="Galeria 1">
-    <img class="galeria-img" src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600" alt="Galeria 2">
-    <img class="galeria-img" src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=600" alt="Galeria 3">
-    <img class="galeria-img" src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600" alt="Galeria 4">
-    <img class="galeria-img" src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600" alt="Galeria 5">
-    <img class="galeria-img" src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600" alt="Galeria 6">
+    <a href="https://images.unsplash.com/photo-1531482615713-2afd69097998?w=1200" data-lightbox="galeria" data-title="Actividad 1" data-aos="zoom-in" data-aos-delay="0">
+      <img class="galeria-img" src="https://images.unsplash.com/photo-1531482615713-2afd69097998?w=600" alt="Galeria 1">
+    </a>
+    <a href="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1200" data-lightbox="galeria" data-title="Actividad 2" data-aos="zoom-in" data-aos-delay="100">
+      <img class="galeria-img" src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600" alt="Galeria 2">
+    </a>
+    <a href="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=1200" data-lightbox="galeria" data-title="Actividad 3" data-aos="zoom-in" data-aos-delay="200">
+      <img class="galeria-img" src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=600" alt="Galeria 3">
+    </a>
+    <a href="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200" data-lightbox="galeria" data-title="Actividad 4" data-aos="zoom-in" data-aos-delay="300">
+      <img class="galeria-img" src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600" alt="Galeria 4">
+    </a>
+    <a href="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=1200" data-lightbox="galeria" data-title="Actividad 5" data-aos="zoom-in" data-aos-delay="400">
+      <img class="galeria-img" src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600" alt="Galeria 5">
+    </a>
+    <a href="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1200" data-lightbox="galeria" data-title="Actividad 6" data-aos="zoom-in" data-aos-delay="500">
+      <img class="galeria-img" src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600" alt="Galeria 6">
+    </a>
   </div>
 </section>
 
-<!-- LIGHTBOX UNICO -->
-<div id="lightbox" class="lightbox">
-  <span class="lightbox-cerrar" id="lightbox-cerrar">&times;</span>
-  <img id="lightbox-img" src="" alt="Imagen ampliada">
-</div>
-
-<!-- CONTACTO -->
 <section id="contacto" class="seccion">
-  <h2>Contacto</h2>
-  <form id="form">
+  <h2 data-aos="fade-up">Contacto</h2>
+  <form id="form" data-aos="fade-up">
     <label for="nombre">Nombre</label>
     <input type="text" id="nombre" placeholder="Tu nombre" required>
     <label for="correo">Correo</label>
@@ -346,7 +344,9 @@
   <p>© 2026 SIGMA - Semillero de Programacion</p>
 </footer>
 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 <script src="/JS/script.js"></script>
-  <script src="../node_modules/lightbox2/dist/js/lightbox.min.js"></script>
 </body>
 </html>
